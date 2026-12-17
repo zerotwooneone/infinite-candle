@@ -9,7 +9,6 @@ from src.effects.lava import LavaLampEffect
 from src.effects.breathing import BreathingEffect
 from src.effects.player import ClipPlayerEffect
 from src.effects.alien import AlienAbductionEffect
-from src.effects.christmas_tree import ChristmasTreeEffect
 from src.plugins.base import PluginEffectAdapter
 from src.plugins.registry import get_plugin_class
 from src.engine.clock import AnimationClock
@@ -36,6 +35,5 @@ def create_effect(config, clock: AnimationClock | None = None):
     elif t == "breathing": return BreathingEffect(config)
     elif t == "clip": return ClipPlayerEffect(config)
     elif t == "alien": return AlienAbductionEffect(config)
-    elif t == "christmas_tree": return ChristmasTreeEffect(config)
 
     return None

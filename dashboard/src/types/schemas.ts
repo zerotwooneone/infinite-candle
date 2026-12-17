@@ -97,19 +97,6 @@ export interface AlienLayer extends BaseLayer {
   transparent: boolean;
 }
 
-export interface ChristmasTreeLayer extends BaseLayer {
-  type: 'christmas_tree';
-  rotate_speed: number;
-  brightness: number;
-  thickness: number;
-  ornament_count: number;
-  ornament_size: number;
-  tree_color: [number, number, number];
-  star_color: [number, number, number];
-  ornament_palette: [number, number, number][];
-  star_height: number;
-}
-
 export interface PluginParamSpec {
   name: string;
   label: string;
@@ -149,7 +136,6 @@ export type LayerConfig =
   | BreathingLayer
   | ClipLayer
   | AlienLayer
-  | ChristmasTreeLayer
   | DynamicPluginLayer;
 
 export interface SceneRequest {

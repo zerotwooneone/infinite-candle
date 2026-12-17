@@ -50,8 +50,7 @@ export const FACTORY_PRESETS = [
   {
     name: 'Candy Cane',
     layers: [
-      { id: generateId(), type: 'stripes', color_a: [55, 0, 0], color_b: [0, 55, 0], angle: 45.0, width: 0.5, speed: 1 },
-      { id: generateId(), type: 'clip', filename: 'snow_heavy.npy', transparent: true }
+      { id: generateId(), type: 'candy_cane' }
     ]
   },
   {

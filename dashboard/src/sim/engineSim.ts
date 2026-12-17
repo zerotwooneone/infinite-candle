@@ -160,7 +160,6 @@ export function simulateFrame(
 
         case 'clip':
         case 'alien':
-        case 'christmas_tree':
         default: {
           // Can't simulate baked/complex content — dim ambient pulse as a placeholder
           const pulse = 8 + 6 * Math.sin(t * 2 + h * 4);
